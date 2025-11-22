@@ -1,0 +1,29 @@
+{
+  "name": "my-first-mobile-project",
+  "version": "1.0.0",
+  "description": "C:\\Users\\overs\\AppData\\Local\\Android\\Sdk",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vovan-u-s/my-first-mobile-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vovan-u-s/my-first-mobile-project/issues"
+  },
+  "homepage": "https://github.com/vovan-u-s/my-first-mobile-project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@wdio/types": "^9.20.0",
+    "appium": "^3.1.1",
+    "appium-uiautomator2-driver": "^6.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "webdriverio": "^9.20.0"
+  }
+}
